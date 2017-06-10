@@ -1,0 +1,3 @@
+# A high level description of the system from a business and user perspective.
+
+A social network for Reality show fanatics. There will be two types of users -- a Moderator and a regular. A moderator creates and deletes shows. This is typically a person that is up to date with the reality show world and will create shows that will be airing soon. A regular will draft characters that they want to root for till the end. If one of their characters is eliminated, the do not get points for that round. Everyone else that has a character in that show will get points (subject to change). The idea is to have bragging rights (based on points) about the characters they pick.
